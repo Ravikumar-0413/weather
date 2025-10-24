@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div class="container">
+
+        <div class="weather_container">
+            <div class="temp">
+                <p id="temp">Temperature: -- °C</p>
+            </div>
+
+            <div class="time_location">
+                <p id="name">City: --</p>
+            </div>
+        </div>
+
+        <nav>
+            <input 
+                type="text" 
+                id="city" 
+                class="search_area" 
+                placeholder="Search for your Location"
+            >
+            <button type="submit" onclick="getWeather()">Search</button>
+        </nav>
+
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
